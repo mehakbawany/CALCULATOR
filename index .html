@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mainbox">
+        <div> <input class="display" type="text"  name="display" id="display" placeholder="000" readonly></div>
+        <div class="buttonbox">
+            <button type="button" onclick="setoperator('*')" class=" button" id="buttonmultiply">*</button>
+            <button type="button" onclick="dellast()" class=" button " id="buttonDel">Del</button>
+            <button type="button" onclick="clearall()" class=" button " id="buttonAC">AC</button>
+
+
+        </div>
+        <div class="buttonbox">
+            <button onclick="appendnumber(1)" class=" button button1" id="button1">1</button>
+            <button type="button" onclick="appendnumber(2)" class=" button button2" id="button2">2</button>
+            <button type="button"  onclick="appendnumber(3)"class=" button button3" id="button3">3</button>
+
+
+        </div>
+        <div class="buttonbox">
+            <button type="button" onclick="appendnumber(4)" class=" button button4" id="button4">4</button>
+            <button type="button"  onclick="appendnumber(5)"class=" button button5" id="button5">5</button>
+            <button type="button" onclick="appendnumber(6)" class=" button button6" id="button6">6</button>
+
+
+        </div>
+        <div class="buttonbox">
+            <button type="button" onclick="appendnumber(7)" class=" button button7" id="button7">7</button>
+            <button  type="button" onclick="appendnumber(8)"class=" button button8" id="button8">8</button>
+            <button  type="button" onclick="appendnumber(9)"class=" button button9" id="button9">9</button>
+
+
+        </div>
+        <div class="buttonbox">
+            <button  onclick="appendnumber(0)" class=" button button0" id="button0">0</button>
+            <button type="button" onclick="setoperator('+')" class=" button " id="buttonadd">+</button>
+            <button type="button" onclick="setoperator('-')" class=" button " id="buttonsubtract">-</button>
+
+
+        </div>
+        <div class="buttonbox">
+            <button type="button" onclick="setoperator('/')" class=" button" id="buttondivide">/</button>
+            <button type="button" onclick="percent()" class=" button " id="buttonpercent">%</button>
+            <button type="button"  onclick="calculation()" class=" button " id="button=">=</button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
